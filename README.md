@@ -1,5 +1,5 @@
-Star Ornament
-a star ornament that lights up.
+ornnament
+a  ornament that lights up.
 
 Overview
 A little star-shaped LED ornament made for Advent \
