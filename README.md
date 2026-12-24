@@ -1,8 +1,8 @@
-ornnament
+Ornnament
 a  ornament that lights up.
 
 Overview
-A little star-shaped LED ornament made for Advent \
+A little Square shaped LED ornament made for Advent \
 
 | Reference | Component | Value / Part | Quantity per PCB | LCSC Part | Cost per PCB |
 |:----------|:----------|:-------------|:----------------:|:----------|-------------:|
